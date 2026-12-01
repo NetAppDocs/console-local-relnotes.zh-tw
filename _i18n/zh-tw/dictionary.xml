@@ -127,4 +127,153 @@
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*選擇來源 Volume 時可查看更多詳細資訊*：Volume 清單現在顯示 Volume 類型、Volume 樣式、SnapLock 類型、現有保護和保護健全狀況。「現有保護」欄位更寬，因此您可以查看所有保護指標（快照、複寫和備份）。</block>
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*支援保護託管在 Azure China North 3 區域的磁碟區*：您現在可以將 ONTAP 磁碟區備份到 Azure China North 3 區域（21Vianet）的 Azure Blob 儲存設備。此支援適用於 Cloud Volumes ONTAP 和內部部署 ONTAP 系統。商業 Azure 和 Azure Government 區域保持不變。</block>
+  <block id="f8a608ad9b8151d28cef8c989fc88592" category="doc">管理功能</block>
+  <block id="1ee8f5ccba3d89ca6c07d13586f1560e" category="paragraph">管理功能可協助您設定、安全的與維護 NetApp Console 本機部署，包括存取、網路連線、稽核、支援資料、移轉和虛擬機器。升級前，請審查傳入連接埠變更，因為封鎖的連接埠上的連線將停止運作。</block>
+  <block id="8e17c7782364f702e18ff6a32ffe8f5d" category="section-title">使用主控台操作角色控制對系統設定的存取</block>
+  <block id="08fd8f01ebc0717f1b528ccfa7f153fb" category="inline-link">了解 Console 操作角色</block>
+  <block id="292c4f611d82559fecafe427e3cd49c4" category="paragraph">現在，您可以控制誰能在 NetApp Console 本機部署的「Console &gt; 系統組態」頁面上進行設定，以及誰只能檢視設定。Console 維運管理員設定這些設定，而 Console 維運檢視者審查這些設定而不進行變更<block ref="e87e37afcf08a6ca3f2709b9a607dabf" category="inline-link-rx"></block>。</block>
+  <block id="7cb7bf88960c96375e181b80cd8fa6aa" category="section-title">在同一頁面上新增成員並指派角色</block>
+  <block id="e9597070609b48004748c351348e14e4" category="inline-link">了解關於新增成員和指派角色</block>
+  <block id="7dd022f20c92177733544846d476b4fb" category="inline-link">了解如何管理成員存取</block>
+  <block id="e86fcaff07541597e94d4050c9a25cfa" category="paragraph">現在，您可以在 NetApp Console 本機部署的單一頁面上新增成員並指派角色，以便新使用者更快獲得存取。您可以從一個可搜尋的角色清單中進行選擇，而不是從角色類別中進行選擇。<block ref="835e635b021c8ebbe3264bbf7221c175" category="inline-link-rx"></block> 和<block ref="ef2f1083bdddeee3289b89d92d014aa5" category="inline-link-rx"></block>。</block>
+  <block id="e7be50486d6ed37bbc34b92e023e9203" category="section-title">為 Active Directory 群組指派角色</block>
+  <block id="15fe08ef157f7539cb250da59131a49c" category="inline-link">了解 Active Directory 群組角色</block>
+  <block id="1e752c3555b51359d494aef8fe006c22" category="inline-link">了解 Active Directory 整合</block>
+  <block id="cbcc8636b0b5e5bdd8daf1db19c3df9a" category="paragraph">現在，您可以透過在 NetApp Console 本機部署中將 Active Directory 群組新增為聯合群組，並在組織、資料夾或機組層級為其指派存取角色，從而更快地讓目錄支援的團隊就職。<block ref="c2105ce58f6cd22a0ed268e5a0b736e5" category="inline-link-rx"></block> 和 <block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>。</block>
+  <block id="050861555c45df44ce03a8161a6d1246" category="section-title">透過多個網域控制器保持驗證可用</block>
+  <block id="daaab713ee7e8d740ee73d656334bcbe" category="paragraph">現在您可以新增備份網域控制器，以便在主網域控制器發生故障時，讓 NetApp Console 本機部署仍可使用目錄驗證。您也可以使用 UPN 或 Bind DN 連線，將目錄搜尋限制在特定的 OU，並在不刪除的情況下更新 Active Directory 整合<block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>。</block>
+  <block id="c5dfedcfba2455266e12ef6f6c53eb9f" category="section-title">在 Active Directory 停電期間保持存取</block>
+  <block id="db91fef321c63ada41144d503ad77aed" category="inline-link">了解本機管理員使用者</block>
+  <block id="ec569107fc782efa10da677bb609e371" category="paragraph">現在，您可以啟用本機管理員使用者，以便在 Active Directory 無法使用或沒有組織管理員可用時，保留對 NetApp Console 本機部署的緊急存取。在停電期間使用它來管理使用者並更新角色。<block ref="7badcaad4f2844e33466dc9ae4b69f5b" category="inline-link-rx"></block>。</block>
+  <block id="b4358b02a9f163c87da1a01264109625" category="section-title">透過 Proxy 路由傳出流量</block>
+  <block id="424593ff13f74e5f93039816ee96c32f" category="inline-link">了解 Proxy 伺服器組態</block>
+  <block id="dbc994f7c820563e7b6436256b4919dd" category="paragraph">您現在可以設定明確或透明的 Proxy 伺服器，以便來自 NetApp Console 本機部署的傳出網際網路流量遵循您組織的網路原則。<block ref="07558127404bc9ab361b6861ce1b69d4" category="inline-link-rx"></block>。</block>
+  <block id="38126b0178da4e0a43f0df630528ea09" category="section-title">使用 CA 簽署的憑證保護連線</block>
+  <block id="215fe504e565ace3dcd6beab6077261e" category="inline-link">了解 CA 簽署的 HTTPS 憑證</block>
+  <block id="e82177644201091de0eb542860bf67f7" category="paragraph">現在您可以為 NetApp Console 本機部署安裝由 CA 簽署的 HTTPS 憑證，以確保連線符合您組織的安全性原則<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block>。</block>
+  <block id="577450cfdbe40adb86f62e7cd1052921" category="section-title">在「稽核」頁面中審查主控台助理工作流程</block>
+  <block id="224a53836ed826f196afab0e62378030" category="inline-link">了解如何審查 Console 助理工作流程</block>
+  <block id="ac9af2b46c2d51dc52a1a60546819847" category="paragraph">現在，您可以在 NetApp Console 本機部署的「稽核」頁面中找到 Console 助理工作流程，與其他已稽核的行動並列。展開工作流程以審查其詳細資料，包括系統建議。<block ref="a9f162a34f10c4778a153ba661d5da44" category="inline-link-rx"></block></block>
+  <block id="f2f4f81a65ada20df313ab59aa5eb5a9" category="section-title">使用關聯 ID 追蹤 ONTAP 變更的行動</block>
+  <block id="e896cb07f57df2295d83b300439d9537" category="inline-link">了解如何將 Console 行動追蹤到 ONTAP</block>
+  <block id="7b6085e9ae014c900f0a7e42815e35d8" category="paragraph">現在，您可以追蹤 NetApp Console 本機部署中的行動至其所做的 ONTAP 變更。Console 本機部署會將一個關聯 ID 新增至稽核事件、 ONTAP 稽核記錄，以及已變更的 ONTAP 物件註解中，以便您可以在 SIEM 工具中建立一個時間軸<block ref="7a79d97d7ded8e44e86d468f3f943869" category="inline-link-rx"></block>。</block>
+  <block id="08b47c7d33544e42103f8b6eb8824201" category="section-title">將稽核日誌匯出到 Webhook 目標位置</block>
+  <block id="010d658ce881c0f74d4b5c13304447a8" category="inline-link">了解如何匯出稽核日誌</block>
+  <block id="bc12513c8cb3a7b54b69d49275bc3d81" category="paragraph">現在您可以將稽核日誌從 NetApp Console 本機部署匯出至 webhook 目標，以便外部應用程式在記錄的行動需要注意時，通知您的團隊或啟動審查工作流程<block ref="8ccfaf27e86837f5d2d3f67bf88ba582" category="inline-link-rx"></block>。</block>
+  <block id="e3749f4c91ea71e072329af954b61a7a" category="section-title">變更 AutoSupport 傳送日誌和警報至 NetApp 支援部門的時機</block>
+  <block id="64bbb89707268ca4ecbd54198eb59e38" category="inline-link">了解 AutoSupport 組態</block>
+  <block id="b504b6e8df0e1737dec8e4e0ec05836b" category="paragraph">您現在可以審查 AutoSupport 在 NetApp Console 本機部署中的設定，並變更其將儲存系統日誌和警示傳送至 NetApp Support 的時間。AutoSupport 預設為開啟。<block ref="7f45c31d350d3b84482ef5012f585df8" category="inline-link-rx"></block>。</block>
+  <block id="294d43e584c65d71669844628f39a0d6" category="section-title">升級前，請將連線從封鎖的傳入連接埠移開</block>
+  <block id="479f5b79ea8f835a8ca2c383098ad079" category="inline-link">了解 NetApp Console 本機部署的網路連接埠</block>
+  <block id="b87bab459653cda8b9ac9a2bf1e83cc1" category="paragraph">5.1.0 版本會阻止除 TCP 連接埠 22、443 和 6443 之外的所有傳入流量進入 NetApp Console 本機部署。使用其他連接埠（例如用於 Web 介面的 TCP 連接埠 9083）的整合在安裝或升級後將停止運作，因此請在升級前將其移至允許的連接埠，例如連接埠 443 上的 HTTPS<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
+  <block id="e9cfc6fc50b59a87e2895e280a551232" category="section-title">從 Active IQ Unified Manager 移轉</block>
+  <block id="fdc609c4afe680826af3d7c953e302ab" category="inline-link">了解移轉規劃</block>
+  <block id="f33a08416e0671f5fc1ce54207ff8527" category="inline-link">了解如何從 Unified Manager 移轉</block>
+  <block id="e895e9c0b7655441a6b2919a780b5bae" category="paragraph">現在，您可以透過一次引導式移轉，將 Active IQ Unified Manager 叢集、使用者和設定移轉至 NetApp Console 本機部署，然後匯入 90 天的歷史資料以保留您的趨勢。<block ref="b916542514db04f93fe1c7f1e9c377d8" category="inline-link-rx"></block> 和 <block ref="5ee4b8b21ccc2fef2515de6b5f076289" category="inline-link-rx"></block>。</block>
+  <block id="40133cf27ca82562c5229674846478f2" category="section-title">選擇部署規模，之後再增加</block>
+  <block id="92212e588a562273bb6807d06fea0bc8" category="inline-link">了解如何從 OVA 檔案安裝</block>
+  <block id="f8b60c1349857bb1ab57d59855d09fdd" category="inline-link">了解如何增加虛擬機器容量</block>
+  <block id="8f53a497d16b02c4353df0cab5bf72cb" category="paragraph">現在，當您安裝 NetApp Console 本機部署時，您可以根據規劃管理的儲存系統數量，選擇小型、中型或大型部署規模。您可以隨著環境的成長而增加規模，但無法回復到較小的規模。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和 <block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
+  <block id="058a54755e3d4b02e2a62b9a7c73b53f" category="section-title">更改 pod 和服務網路 CIDR</block>
+  <block id="c0941033059e665b16379efffee88598" category="inline-link">了解如何變更 pod 和服務網路 CIDR</block>
+  <block id="555c93a7198d801b1763f2a4bc6cacdb" category="paragraph">現在，當預設範圍與您的網路衝突時，您可以從維護主控台變更 NetApp Console 本機部署的內部 pod 和服務網路範圍。這項變更會重新啟動 VM，因此請規劃停機。<block ref="b71c709f52c9809d294c17b2926895e7" category="inline-link-rx"></block></block>
+  <block id="566ccd27e9d21ed0e7f05024df798f41" category="section-title">取得虛擬機器資源、憑證過期和組態變更失敗的警報</block>
+  <block id="9cee24f57123c411bc9f7bf324a0d4be" category="inline-link">了解 Console 本機部署虛擬機器警報</block>
+  <block id="5c8800ee3f70d88c73ec1a781731ee83" category="paragraph">現在您可以了解 NetApp Console 本機部署虛擬機器何時 CPU、記憶體容量或磁碟空間不足，以便在服務變慢或失敗之前新增資源。警報頁面也會顯示 TLS 憑證何時即將過期或組態變更（例如 Proxy 或部署大小變更）何時失敗。<block ref="2d4092515a652b7297008165fc99ec1b" category="inline-link-rx"></block>。</block>
+  <block id="19ef0a17169127e5e199d0bb3b699667" category="section-title">儲存設備管理功能</block>
+  <block id="f61b88feeda5d40c147a5f5b768d1110" category="paragraph">儲存管理功能可協助您新增、資源配置、監控和保護 Console 本機部署所管理的儲存系統，並回應其警報和事件。</block>
+  <block id="3d29b5d6df7c686420c77974bdab4d3a" category="section-title">使用儲存設備角色管理通知</block>
+  <block id="260f6136c7d4aaafed58f767d5b36b80" category="inline-link">了解儲存設備角色權限</block>
+  <block id="23fb9bb9ee29c7e3c7f8805b1bfaf130" category="inline-link">了解通知規則</block>
+  <block id="e957d330ed49c64888ee25b0146762b3" category="paragraph">儲存管理員現在可以在 NetApp Console 本機部署中檢視、建立、修改和刪除警報通知規則。儲存檢視者無需變更規則即可檢視通知。<block ref="eebda3633b28ebaa294ea241954fa76d" category="inline-link-rx"></block> 和<block ref="8e28aafb71e169d9cec6a622dfa3078e" category="inline-link-rx"></block>。</block>
+  <block id="c31ee14fd481b4edb8b96c38d89ace4d" category="section-title">檢視事件與警報</block>
+  <block id="d4567951b020b00b85b1dd539b8fea66" category="inline-link">了解檢視事件</block>
+  <block id="81f5a9e00e54dc57b6145f4da8acd349" category="inline-link">了解警報和事件</block>
+  <block id="bb7825245247ab794a6d5dfeda08488c" category="paragraph">現在，您可以在「警報概覽」頁面的「事件」標籤上查看事件的即時動態，例如自動 Volume 調整大小或 Autonomous Engine 行動，這與有狀態警報是分隔的。<block ref="903f8ba8c8b1f14265dc9bfa8968b275" category="inline-link-rx"></block> 以及<block ref="fe7468c5077598b8ffda28852c4100f1" category="inline-link-rx"></block>。</block>
+  <block id="a55de3d646751c880d64f40a29007c82" category="section-title">路由警報、事件或兩者的通知</block>
+  <block id="58665fb716c8a87e96ff413837c10c1d" category="inline-link">了解如何配置通知規則</block>
+  <block id="15bb8546b310889a8bb69ec973363657" category="paragraph">現在您可以建立符合警報、事件或兩者的通知規則，並將條件限定在機組、系統或儲存設備類別範圍內。這可讓您透過已經用於警報的相同通知管道，來路由作業完成等操作事件<block ref="c292fe9886ef10a841cf07798332d3ff" category="inline-link-rx"></block>。</block>
+  <block id="4213ca987b822956b4463ebe7e87f004" category="section-title">審查和自訂警報監控器</block>
+  <block id="22a4f5b41823e3ef1367d7dc5dcd98cf" category="inline-link">了解警報和事件監控器</block>
+  <block id="cb444d0d8e058359bbb37138c33c0279" category="paragraph">現在，您可以在 NetApp Console 本機部署的「監控器」頁面上，審查 NetApp 提供的每個警報監控器和事件監控器。您可以啟用或停用警報監控器，並調整其閾值<block ref="afdb93193436f24f2754b8e92dd9c132" category="inline-link-rx"></block>。</block>
+  <block id="e0d5ccb61335e2b89568cf77bf531704" category="section-title">監控機組庫存的保護和健全狀況</block>
+  <block id="2a9328b03dc073e898753f8d7555ec70" category="inline-link">了解如何使用庫存監控機組</block>
+  <block id="ef6a49aeb2fbc2184a031dbc8e687665" category="paragraph">現在，您可以審查整個機組的保護覆蓋範圍和關係健全狀況，並監控跨系統、SVM、Volume 等的硬體和運作健全狀況。新增的「保護」與「健全狀況」檢視參加了 NetApp Console 本機部署機組庫存中的「容量」、「效能」與「安全性」檢視<block ref="9f37add5377464af27b1d269e4808f0d" category="inline-link-rx"></block>。</block>
+  <block id="2e17bc958f6a5c2b92c6fe29ea652b06" category="section-title">使用標籤標記和整理儲存設備</block>
+  <block id="a0aa3b4f9d191af4ac6fe34a03dbfafb" category="inline-link">了解標籤</block>
+  <block id="8286b0be90972af55eb7d1285cdfb574" category="paragraph">現在您可以建立標籤目錄和組織範圍的標籤規則，並在探索或資源配置期間手動將標籤套用到系統、SVM、Volume 和 LUN。指派標籤管理員角色來管理目錄，並指派標籤使用者角色來套用標籤。<block ref="101b2994f8d06499d3a59ecdb1842e7f" category="inline-link-rx"></block>。</block>
+  <block id="d1c385cc27324f9b04c81c1ab80a7635" category="section-title">資源配置儲存設備時取得系統建議</block>
+  <block id="ffbd49404635d506378cb78828981db4" category="inline-link">了解儲存設備資源配置</block>
+  <block id="7f23b39c7d2a0a1c871d8645079848cd" category="paragraph">當您以儲存設備類別資源配置 Volume 或 LUN 時，現在可以從最受推薦的系統中進行選擇，這些系統會根據其與儲存設備類別原則的相符程度進行排名。Volume 和 LUN 的建立現在會作為背景作業執行，您會在作業啟動、完成或失敗時收到通知。<block ref="b7982b4f08da6438ba647cca592f7c2a" category="inline-link-rx"></block></block>
+  <block id="91c74974153510715ee25cc1f92d2603" category="section-title">將儲存設備類別與現有 Volume 關聯</block>
+  <block id="0d0642f2a49ea1c6a80410fb242c7cc0" category="inline-link">了解如何將儲存設備類別與 Volume 關聯</block>
+  <block id="cf50d53dfc13356d113f6ad474a0a9e4" category="paragraph">現在，您可以在 NetApp Console 本機部署中關聯、變更或移除現有 Volume 的儲存設備類別，以便根據該類別監控該 Volume<block ref="1d76f6ab253b70bff54152821f109786" category="inline-link-rx"></block>。</block>
+  <block id="55feb2c1b6ebf5802fc04b44adb8b3f7" category="section-title">啟用儲存設備類別漂移自動修復功能</block>
+  <block id="736bf42d54d6d706febecdc648930b74" category="inline-link">了解如何修復儲存設備類別漂移</block>
+  <block id="6f3442c8bd53316caddb3e5a2ef3cefd" category="paragraph">現在您可以為系統定義的儲存設備類別啟用自動修復功能，以便 NetApp Console 本機部署在相符的偏差警報觸發時，能夠恢復預期的自動增長或 Snapshot 原則設定<block ref="e03e1b5269de379452f2ce50e528ce2d" category="inline-link-rx"></block>。</block>
+  <block id="51d3858d115054709ed659e70da0de60" category="section-title">新增 StorageGRID 和 E 系列系統</block>
+  <block id="adf18a387ba8f848ab8d5704f38a18f5" category="inline-link">了解如何新增系統</block>
+  <block id="4801f431b452f7416e5a2ca91e0fdbb8" category="paragraph">現在，除了內部部署 ONTAP 叢集之外，您還可以使用相同的引導式新增系統流程，將 StorageGRID 和 E 系列系統新增至 NetApp Console 本機部署。<block ref="e6d8617cd343473a5c9f3ad433f8a93d" category="inline-link-rx"></block></block>
+  <block id="8c7129536a7a20d2eef949799bf58ad6" category="section-title">群組與批次修復警報</block>
+  <block id="4cb2fd0e49e193363c34815a9efa86fe" category="inline-link">了解警報補救行動</block>
+  <block id="3e122e18da94f5733da18a7b0fecae00" category="paragraph">現在，您可以從「可修復警報」標籤中審查按警報規則分組的警報，並對整個群組套用單一修復行動或忽略，而無需單獨處理每個警報<block ref="9aec00b5ed76884a83905313aa93bfa4" category="inline-link-rx"></block>。</block>
+  <block id="55ade3d27d91fd25357b9f15337e59f3" category="section-title">在首頁尋找可補救的警報群組</block>
+  <block id="5519ade14fb63485514347c092defb23" category="inline-link">了解首頁計量</block>
+  <block id="abc7a43a6c8a481da82704a564c88af6" category="paragraph">您現在可以直接從 NetApp Console 本機部署的首頁審查可補救的警示群組。此清單取代了「建議的補救措施」卡。<block ref="9b3f2d86c2480a1944b14aed4d014fc9" category="inline-link-rx"></block></block>
+  <block id="d0fdead67c69c49018071a1c7b045824" category="section-title">規劃和監控 ONTAP 升級</block>
+  <block id="d5e67ad9e9a84a282caee216233369b4" category="inline-link">了解 ONTAP 升級</block>
+  <block id="d80a9faa1edf559bb1b35fe4ab380f45" category="inline-link">了解如何監控升級</block>
+  <block id="8cf17fdbe26306c194bceceec3b4c792" category="paragraph">現在您可以從「升級」儀表板檢視整個機組的升級準備情況、CVE 暴露情況和 ONTAP 版本經銷，並使用自動預先檢查和事後檢查來規劃單一系統升級。追蹤正在進行的升級並審查整個機組的升級記錄。ONTAP 升級是 NetApp Console 本機部署中的技術預覽。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
+  <block id="9fe37e8d0c7d3658ae6e1361a91ef2a3" category="section-title">監控 MetroCluster 機組關係</block>
+  <block id="df30499d29b03188ec06821a828b9a00" category="inline-link">了解 MetroCluster 機組支援</block>
+  <block id="5463caf252f8a1e28e267008e8ec5f2f" category="paragraph">現在，您可以在與其他保護關係相同的機組檢視中，追蹤 ONTAP MetroCluster 保護關係及其健全狀況。<block ref="91525d35bf40f2c8b01170b1f3a3c0e5" category="inline-link-rx"></block>。</block>
+  <block id="8afe192589869dcf7f31ef3c919340eb" category="section-title">監控 E 系列和 StorageGRID 警報</block>
+  <block id="713ceae517dbd9b4bc19b7748f6aea31" category="inline-link">了解 E 系列警報</block>
+  <block id="47bfe166a13ec27b03af9b25e8148268" category="inline-link">了解 StorageGRID 警報</block>
+  <block id="a7d039639ec0232a971b726d9b913536" category="paragraph">現在，您可以在 NetApp Console 本機部署中，於與 ONTAP 和 NetApp Backup and Recovery 警報相同的「警報」頁面上，監控 E 系列和 StorageGRID 警報。每個警報都包含嚴重性和影響範圍，您可以將這些警報包含在通知規則中。<block ref="c407bf1302991c48adf0b88c7c89eec9" category="inline-link-rx"></block> 和 <block ref="5ac284fca59283bf8cc67ea2724d1484" category="inline-link-rx"></block>。</block>
+  <block id="d115985d0e9cb53bdab7599089d965be" category="section-title">使用 Console 助理進行計量、資源配置和 ONTAP 管理</block>
+  <block id="d5fc4106714e4828d2904733226a81fc" category="inline-link">了解支援的 Console 助理操作</block>
+  <block id="51c810a679a91a686c0add4faf680c15" category="paragraph">您現在可以在 NetApp Console 本機部署中使用 Console 助理來分析容量與效能計量、取得資源配置建議或資源配置 Volume、LUN 和 CIFS/SMB 共享，並執行支援的 ONTAP 管理作業。可用的作業取決於您的角色。Console 助理是一項技術預覽<block ref="1cafa0067633f377283b377f244666c4" category="inline-link-rx"></block>。</block>
+  <block id="9486564bf3e93ad4ccf784cbb6ba5ac3" category="section-title">控制 Console 助理在未經詢問下執行的操作量</block>
+  <block id="b3f4bdf77350568247ee23a004478eb0" category="inline-link">了解如何選擇 Console 助理在採取行動前何時詢問</block>
+  <block id="5d584f7349c0014ee0eb572e004047e7" category="paragraph">現在您可以選擇 Console 助理在 NetApp Console 本機部署中使用的功能，以及每項功能的自主程度，以便儲存設備變更能夠獲得團隊所需的審查。對於「分析儲存設備」和「管理儲存設備」，請選擇「關閉」、「要求核准每個新要求」，或「允許」讓助理無需核准即可繼續。Console 助理是一項技術預覽<block ref="84ef4be88a97ee9a5f7009adf0dea206" category="inline-link-rx"></block>。</block>
+  <block id="3e484a8f03db4434901cd900281b8924" category="section-title">資料服務功能</block>
+  <block id="82e9ca8f5d05430203ccf0997b9c5a09" category="paragraph">資料服務功能將 NetApp 保護和恢復資料的服務引入到 Console 本機部署中，並透過角色控制誰可以使用每項服務。</block>
+  <block id="2163bfd097751fd168a95019c9bbbb4e" category="paragraph">Console 本機部署 5.1.0 包含下列資料服務版本。</block>
+  <block id="df644ae155e79abf54175bd15d75f363" category="cell">產品名稱</block>
+  <block id="34b6cd75171affba6957e308dcbd92be" category="cell">版本</block>
+  <block id="26f9b73dcb7d75b93bb9e3723ce4baad" category="cell">自上個版本以來的變更</block>
+  <block id="cc6088539286339733631d73fb51774b" category="cell">NetApp Backup and Recovery</block>
+  <block id="3166695f5111bb49984dab9ce0b4fc77" category="cell">5.9.0</block>
+  <block id="a0f66fdbde042599d314470228f3ca6d" category="inline-link">NetApp Console 頁面新增功能</block>
+  <block id="8e7ca4dfa3832c945740947f90fd04b7" category="cell">前往<block ref="242543b3adc9f1f783214aa9997396f2" category="inline-link-rx"></block>。</block>
+  <block id="19cbafc0246850c97323cac4fb786794" category="cell">NetApp Disaster Recovery</block>
+  <block id="d19eb187a7cd3e312e97d0d357da0464" category="cell">4.3.9</block>
+  <block id="f80eda857c05138074b68a18c2bd017b" category="inline-link">NetApp Disaster Recovery 頁面新增功能</block>
+  <block id="7e65437cab8675b3bf8697b8e2e005eb" category="cell">Console 本機部署的首次版本。前往<block ref="71842d495847f4f1083f28799c46225e" category="inline-link-rx"></block>。</block>
+  <block id="482624343846ddb29f750bcc754132ea" category="section-title">使用 NetApp Disaster Recovery 保護和恢復 VMware 和 Kubernetes 應用程式</block>
+  <block id="262fd34ac17fc3795ec399a2830aee77" category="inline-link">了解災難恢復角色</block>
+  <block id="67a4b4d0a88d7fc6b0ef85b232ef7613" category="inline-link">了解資料服務</block>
+  <block id="8469c195211b885c3a4a06c9164b8118" category="paragraph">現在，您可以在 NetApp Console 本機部署中使用 NetApp Disaster Recovery 來保護您的 VMware 和 Kubernetes 應用程式，並在停電、故障或計畫性維護後恢復它們。Disaster Recovery 角色控制誰可以使用該服務。<block ref="81d23a0768e7e65fd0fb82b01c1ba0de" category="inline-link-rx"></block> 和 <block ref="588f6912530b04a4d4918457f4fa07c1" category="inline-link-rx"></block>。</block>
+  <block id="0dcaadda8d68cc74b07c19a6eb8bbf9e" category="section-title">管理 NetApp Backup and Recovery 的 AWS 和 Azure 認證資料</block>
+  <block id="62cb0af52eacb7fdaac21cdbfd8d84f1" category="inline-link">了解 AWS 認證資料</block>
+  <block id="1e2942e4091cbdd6e3ccf5482661bf65" category="inline-link">了解 Azure 認證資料</block>
+  <block id="826c9df3d58bb0334902d5562fd13d82" category="paragraph">現在，您可以使用儲存在 NetApp Console 本機部署中的 AWS 或 Azure 認證資料，將 NetApp Backup and Recovery 連接到您的雲端備份目標，並為不同的帳戶或存取範圍管理分隔的認證資料集。<block ref="d3a422dd72ea6785ca607d1fdbda22d4" category="inline-link-rx"></block> 或 <block ref="938a370b622d6d206c1d0051efc539b9" category="inline-link-rx"></block>。</block>
+  <block id="67ca9a0fbdb1bf4175c95f742faa5f47" category="doc">NetApp Console 本地部署 GA 版本支援</block>
+  <block id="098339c27d0be5b3f8fd9993cd80e708" category="paragraph">在此版本中，NetApp Backup and Recovery 現已支援適用於所有工作負載的 NetApp Console 本機部署 GA 版本。NetApp Console 本機部署是 NetApp Console 的獨立式部署，您可以將其安裝在自己的基礎架構上。GA 版本帶來了以下新功能：</block>
+  <block id="b91f291cb8c976137f88609b9cc73450" category="list-text">*Amazon S3 作為備份目標*：您現在可以將內部部署的 ONTAP Volume（包括 FlexGroup Volume）備份到 Amazon S3，並從這些備份中還原。您可以建立新的儲存桶或使用現有的儲存桶，並使用 DataLock 來保護備份免遭刪除與修改。</block>
+  <block id="144e2fcf20ec794a4782201b99ebe190" category="list-text">*Azure Blob 儲存設備作為備份目標*：現在您可以將內部部署 ONTAP Volume（包括 FlexGroup Volume）備份到 Azure Blob 儲存設備，並從這些備份還原。您可以建立新的儲存設備帳戶，或使用現有帳戶。</block>
+  <block id="434903ff47fd7731f2f6f83c72de31b6" category="list-text">*S3 相容物件儲存作為備份目標*：除了 StorageGRID 和 ONTAP S3 之外，您現在還可以將內部部署 ONTAP Volume 備份到第三方 S3 相容物件儲存，例如 Wasabi 或 MinIO。S3 相容物件儲存不支援 DataLock、歸檔與 MetroCluster 組態。</block>
+  <block id="793163208af6ed49102342cc707d204d" category="list-text">*StorageGRID 歸檔至 AWS 或 Azure*：您現在可以將較舊的 StorageGRID 備份分層至 Amazon S3 （S3 Glacier 或 S3 Glacier Deep Archive）或 Azure Blob 儲存設備，以實現低成本的長期保留。</block>
+  <block id="a2d6553cbd29fbce765f60dd1752c33f" category="list-text">*AWS PrivateLink 支援*：現在您可以透過 VPC 中的私有 S3 介面端點，而非公有 S3 端點，將備份流量傳送到 Amazon S3。</block>
+  <block id="35b5807bec4382aaf4dbf481f0f91b54" category="list-text">*Azure Private Link 支援*：NetApp Backup and Recovery 現在可以為您選擇的子網路中的儲存設備帳戶建立 Azure 專用端點，以便備份流量保留在您的專用網路上。</block>
+  <block id="1226814803f16fd6fa267c1b385b3e70" category="list-text">*Proxy 支援*：NetApp Backup and Recovery 現在可以透過您在 NetApp Console 本機部署中設定的 Proxy 傳送雲端流量。支援需要登入或無需登入的明確 Proxy，以及使用您的 CA 憑證檢查 TLS 流量的明確 Proxy。不支援透明 Proxy。</block>
+  <block id="1f6abd17810c5eb72945cc33eeb38a8b" category="list-text">*ONTAP NFS Volume 上的索引目錄*：現在，您可以將 ONTAP Volumes Search &amp; Restore 所使用的索引目錄儲存在您選擇的 ONTAP NFS Volume 上，而不是儲存在 NetApp Console 本機部署叢集的本機儲存設備上。</block>
+  <block id="1fb13f11d46975ea7eb501507d354153" category="paragraph">在 NetApp Console 本機部署中，不支援將 Google Cloud Storage 作為備份目標。</block>
+  <block id="559d912b44ff1cafa5bcdee1d3a05238" category="inline-link">NetApp Console 本機部署文件</block>
+  <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">有關 NetApp Console 本地部署的詳細資訊，請參閱<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>。</block>
+  <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetes 工作負載增強</block>
+  <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">在此版本中，NetApp Backup and Recovery 針對 Kubernetes 工作負載引進了下列增強功能：</block>
+  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*正式版支援隔離資源*：如果在 NetApp Console 本機部署中執行 NetApp Backup and Recovery，您可以發現、保護和還原隔離的 Kubernetes 資源。此功能已結束預覽階段，現已於此版本正式提供。</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
 </blocks>
