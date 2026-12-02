@@ -276,4 +276,6 @@
   <block id="bb9f5114df569c66d5678781a29f9c65" category="paragraph">5.1.0 版本會封鎖所有傳入 NetApp Console 本機部署的流量，但 TCP 連接埠 22、443 和 6443 除外。使用其他連接埠的整合（例如 Web 介面使用的 TCP 連接埠 9083）在您安裝或升級後將停止運作，因此請在升級前將其移至允許的連接埠，例如連接埠 443 上的 HTTPS。僅保持開啟最低限度的必要連接埠，可顯著提升您的安全性狀態。<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block></block>
   <block id="5864a64e79490ca23067e45a1c9f4ddc" category="section-title">根據您的 NetApp 資產規模選擇部署</block>
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">現在，當您安裝 NetApp Console 本機部署時，您可以根據計畫管理的儲存設備系統數量，選擇小型、中型或大型（預覽版）部署規模。您可以隨著環境的成長增加規模，但無法回復到較小的規模。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">在正式發布（GA）中支援的 Oracle Database 工作負載</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作負載支援不再處於預覽狀態，現在已在 NetApp Backup and Recovery 中正式推出（GA）。</block>
 </blocks>
