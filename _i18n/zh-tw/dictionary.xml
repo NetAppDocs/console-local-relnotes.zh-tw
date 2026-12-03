@@ -128,7 +128,6 @@
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*支援保護託管在 Azure China North 3 區域的磁碟區*：您現在可以將 ONTAP 磁碟區備份到 Azure China North 3 區域（21Vianet）的 Azure Blob 儲存設備。此支援適用於 Cloud Volumes ONTAP 和內部部署 ONTAP 系統。商業 Azure 和 Azure Government 區域保持不變。</block>
   <block id="f8a608ad9b8151d28cef8c989fc88592" category="doc">管理功能</block>
-  <block id="1ee8f5ccba3d89ca6c07d13586f1560e" category="paragraph">管理功能可協助您設定、安全的與維護 NetApp Console 本機部署，包括存取、網路連線、稽核、支援資料、移轉和虛擬機器。升級前，請審查傳入連接埠變更，因為封鎖的連接埠上的連線將停止運作。</block>
   <block id="8e17c7782364f702e18ff6a32ffe8f5d" category="section-title">使用主控台操作角色控制對系統設定的存取</block>
   <block id="08fd8f01ebc0717f1b528ccfa7f153fb" category="inline-link">了解 Console 操作角色</block>
   <block id="292c4f611d82559fecafe427e3cd49c4" category="paragraph">現在，您可以控制誰能在 NetApp Console 本機部署的「Console &gt; 系統組態」頁面上進行設定，以及誰只能檢視設定。Console 維運管理員設定這些設定，而 Console 維運檢視者審查這些設定而不進行變更<block ref="e87e37afcf08a6ca3f2709b9a607dabf" category="inline-link-rx"></block>。</block>
@@ -272,10 +271,11 @@
   <block id="ef4afb9fbd9622825684307da6dfbba5" category="paragraph">現在您可以為 NetApp Console 本機部署安裝由 CA 簽署的憑證，以符合您組織的安全性原則。<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block>。</block>
   <block id="4158afd9f5288175c767479bf9e1ebf4" category="section-title">啟用 AutoSupport 並將日誌傳送至 NetApp 支援部門</block>
   <block id="5de3ad470dc41ab5e9b1710f25016cb1" category="paragraph">AutoSupport 現已可用，並預設為啟用。您可以將其開啟或關閉，並選擇將日誌傳送給 NetApp 支援團隊的星期和時間。您也可以隨需傳送 AutoSupport 訊息<block ref="7f45c31d350d3b84482ef5012f585df8" category="inline-link-rx"></block>。</block>
-  <block id="bb9f5114df569c66d5678781a29f9c65" category="paragraph">5.1.0 版本會封鎖所有傳入 NetApp Console 本機部署的流量，但 TCP 連接埠 22、443 和 6443 除外。使用其他連接埠的整合（例如 Web 介面使用的 TCP 連接埠 9083）在您安裝或升級後將停止運作，因此請在升級前將其移至允許的連接埠，例如連接埠 443 上的 HTTPS。僅保持開啟最低限度的必要連接埠，可顯著提升您的安全性狀態。<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block></block>
   <block id="5864a64e79490ca23067e45a1c9f4ddc" category="section-title">根據您的 NetApp 資產規模選擇部署</block>
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">現在，當您安裝 NetApp Console 本機部署時，您可以根據計畫管理的儲存設備系統數量，選擇小型、中型或大型（預覽版）部署規模。您可以隨著環境的成長增加規模，但無法回復到較小的規模。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">在正式發布（GA）中支援的 Oracle Database 工作負載</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作負載支援不再處於預覽狀態，現在已在 NetApp Backup and Recovery 中正式推出（GA）。</block>
   <block id="641a4ed716b904adb95f69a9d9ad07b7" category="paragraph">現在，您可以從「升級」儀表板檢視整個機組的升級準備情況、CVE 暴露情況和 ONTAP 版本經銷，並可並行規劃最多 10 個系統的升級，同時自動執行預先檢查和事後檢查。追蹤正在進行的升級並審查整個機組的升級記錄。ONTAP 升級是 NetApp Console 本地部署中的技術預覽。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
+  <block id="59bdfdf7c5aa6dadf6be8814c525fe4d" category="paragraph">管理功能可協助您設定、安全的與維護 NetApp Console 本機部署，包括存取、網路連線、稽核、支援資料、移轉和虛擬機器。</block>
+  <block id="04342ad0ca00ed8ff26a725284ae9420" category="paragraph">5.1.0 版本會封鎖所有傳入 NetApp Console 本機部署的流量，但 TCP 連接埠 22、443 和 6443 除外。使用其他連接埠的整合與管理程序（例如在 TCP 連接埠 9083 上存取 Web 介面），在您安裝或升級後將停止運作，且升級不會發出警告。請在升級前將它們移至允許的連接埠，例如連接埠 443 上的 HTTPS。僅開啟最低限度所需的連接埠可顯著提升您的安全性狀態<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
 </blocks>
