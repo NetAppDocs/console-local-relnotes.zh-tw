@@ -216,7 +216,6 @@
   <block id="d0fdead67c69c49018071a1c7b045824" category="section-title">規劃和監控 ONTAP 升級</block>
   <block id="d5e67ad9e9a84a282caee216233369b4" category="inline-link">了解 ONTAP 升級</block>
   <block id="d80a9faa1edf559bb1b35fe4ab380f45" category="inline-link">了解如何監控升級</block>
-  <block id="8cf17fdbe26306c194bceceec3b4c792" category="paragraph">現在您可以從「升級」儀表板檢視整個機組的升級準備情況、CVE 暴露情況和 ONTAP 版本經銷，並使用自動預先檢查和事後檢查來規劃單一系統升級。追蹤正在進行的升級並審查整個機組的升級記錄。ONTAP 升級是 NetApp Console 本機部署中的技術預覽。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
   <block id="9fe37e8d0c7d3658ae6e1361a91ef2a3" category="section-title">監控 MetroCluster 機組關係</block>
   <block id="df30499d29b03188ec06821a828b9a00" category="inline-link">了解 MetroCluster 機組支援</block>
   <block id="5463caf252f8a1e28e267008e8ec5f2f" category="paragraph">現在，您可以在與其他保護關係相同的機組檢視中，追蹤 ONTAP MetroCluster 保護關係及其健全狀況。<block ref="91525d35bf40f2c8b01170b1f3a3c0e5" category="inline-link-rx"></block>。</block>
@@ -278,4 +277,5 @@
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">現在，當您安裝 NetApp Console 本機部署時，您可以根據計畫管理的儲存設備系統數量，選擇小型、中型或大型（預覽版）部署規模。您可以隨著環境的成長增加規模，但無法回復到較小的規模。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 和<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">在正式發布（GA）中支援的 Oracle Database 工作負載</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 工作負載支援不再處於預覽狀態，現在已在 NetApp Backup and Recovery 中正式推出（GA）。</block>
+  <block id="641a4ed716b904adb95f69a9d9ad07b7" category="paragraph">現在，您可以從「升級」儀表板檢視整個機組的升級準備情況、CVE 暴露情況和 ONTAP 版本經銷，並可並行規劃最多 10 個系統的升級，同時自動執行預先檢查和事後檢查。追蹤正在進行的升級並審查整個機組的升級記錄。ONTAP 升級是 NetApp Console 本地部署中的技術預覽。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 和<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
 </blocks>
